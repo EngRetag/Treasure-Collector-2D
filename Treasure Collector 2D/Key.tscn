@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dv1csphmauwps"]
+
+[ext_resource type="Texture2D" uid="uid://quorhk32h1dw" path="res://Assets/Items/key_yellow.png" id="1_3nogi"]
+[ext_resource type="Script" uid="uid://7pybr271elej" path="res://Key.gd" id="2_40kd0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1h6ra"]
+radius = 52.95281
+
+[node name="Key" type="Area2D" unique_id=946618533]
+script = ExtResource("2_40kd0")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=98573718]
+position = Vector2(75, 60)
+texture = ExtResource("1_3nogi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=848171097]
+position = Vector2(74, 62)
+shape = SubResource("CircleShape2D_1h6ra")

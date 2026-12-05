@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://b6pix2f2ou7i7"]
+
+[ext_resource type="AudioStream" uid="uid://dpvslrrftii5o" path="res://Assets/Sounds/sfx_jump.ogg" id="1_hkcgi"]
+[ext_resource type="Script" uid="uid://0i2lsduleiil" path="res://sound_manager.gd" id="1_ie3hi"]
+[ext_resource type="AudioStream" uid="uid://bw6a83p5ucmqs" path="res://Assets/Sounds/sfx_coin.ogg" id="2_ie3hi"]
+[ext_resource type="AudioStream" uid="uid://bx3bisufg0ble" path="res://Assets/Sounds/sfx_gem.ogg" id="3_75b5a"]
+[ext_resource type="AudioStream" uid="uid://bcmm66a61jma5" path="res://Assets/Sounds/sfx_hurt.ogg" id="4_u6a2s"]
+[ext_resource type="AudioStream" uid="uid://wokumedp5haq" path="res://Assets/Sounds/sfx_magic.ogg" id="5_4tjqc"]
+[ext_resource type="AudioStream" uid="uid://bum2kpuyfg8im" path="res://Assets/Sounds/sfx_disappear.ogg" id="6_m7opv"]
+[ext_resource type="AudioStream" uid="uid://7v7br51ouujl" path="res://Assets/Sounds/sfx_select.ogg" id="7_r3vph"]
+
+[node name="SoundManager" type="Node" unique_id=1162826188]
+script = ExtResource("1_ie3hi")
+
+[node name="JumpSound" type="AudioStreamPlayer" parent="." unique_id=1965379516]
+stream = ExtResource("1_hkcgi")
+
+[node name="CoinSound" type="AudioStreamPlayer" parent="." unique_id=992690572]
+stream = ExtResource("2_ie3hi")
+
+[node name="KeySound" type="AudioStreamPlayer" parent="." unique_id=1062167456]
+stream = ExtResource("3_75b5a")
+
+[node name="HurtSound" type="AudioStreamPlayer" parent="." unique_id=309079243]
+stream = ExtResource("4_u6a2s")
+
+[node name="WinSound" type="AudioStreamPlayer" parent="." unique_id=1914002594]
+stream = ExtResource("5_4tjqc")
+
+[node name="GameOverSound" type="AudioStreamPlayer" parent="." unique_id=1535317400]
+stream = ExtResource("6_m7opv")
+
+[node name="ClickSound" type="AudioStreamPlayer" parent="." unique_id=515963505]
+stream = ExtResource("7_r3vph")

@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://3xg1ai2dmnt3"]
+
+[ext_resource type="Script" uid="uid://brfjqhsfmy4d0" path="res://main_menu.gd" id="1_h7a2f"]
+[ext_resource type="Texture2D" uid="uid://c3easf11mpgku" path="res://Assets/backgrounds/background_color_trees.png" id="2_qoqlk"]
+[ext_resource type="Texture2D" uid="uid://cbjinnbyen3y2" path="res://Assets/characters/character_pink_idle.png" id="3_iwfq2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ilabv"]
+content_margin_left = 30.0
+content_margin_top = 25.0
+content_margin_right = 30.0
+content_margin_bottom = 25.0
+bg_color = Color(0.6288588, 0.6288589, 0.62885875, 0.827451)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rlxw3"]
+content_margin_left = 30.0
+content_margin_top = 25.0
+content_margin_right = 30.0
+content_margin_bottom = 25.0
+bg_color = Color(0.832902, 0.83290213, 0.8329019, 0.8509804)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[node name="MainMenu" type="Control" unique_id=404804690]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h7a2f")
+
+[node name="Background" type="TextureRect" parent="." unique_id=2143255027]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_qoqlk")
+expand_mode = 1
+
+[node name="MenuPanel" type="PanelContainer" parent="." unique_id=471700277]
+custom_minimum_size = Vector2(400, 380)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -198.0
+offset_top = -190.0
+offset_right = 202.0
+offset_bottom = 190.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ilabv")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuPanel" unique_id=1105506495]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="LogoIcon" type="TextureRect" parent="MenuPanel/VBoxContainer" unique_id=333537592]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("3_iwfq2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleLabel" type="Label" parent="MenuPanel/VBoxContainer" unique_id=121647774]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Treasure Collector 2D"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=814190551]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "Start Game"
+
+[node name="InstructionsButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=161248524]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "Instructions"
+
+[node name="ExitButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=366213304]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "Exit Game"
+
+[node name="InstructionsPanel" type="PanelContainer" parent="." unique_id=161395969]
+custom_minimum_size = Vector2(520, 360)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -198.0
+offset_top = -190.0
+offset_right = 202.0
+offset_bottom = 190.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ilabv")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InstructionsPanel" unique_id=1846255280]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="InstructionsTitle" type="Label" parent="InstructionsPanel/VBoxContainer" unique_id=1251006871]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "How to Play"
+horizontal_alignment = 1
+
+[node name="InstructionsText" type="Label" parent="InstructionsPanel/VBoxContainer" unique_id=1939011344]
+custom_minimum_size = Vector2(450, 180)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "- Move Left / Right: Arrow Keys or A / D
+- Jump (Double Jump): Space or W / Up Arrow
+- Collect coins and gems to increase your score.
+- Grab the Golden Key in each level to unlock the Door.
+- Avoid Cacti, Enemies, Bees, and Water!"
+autowrap_mode = 2
+
+[node name="CloseButton" type="Button" parent="InstructionsPanel/VBoxContainer" unique_id=170553174]
+custom_minimum_size = Vector2(140, 42)
+layout_mode = 2
+text = "Back"
+
+[node name="ConfirmPanel" type="PanelContainer" parent="." unique_id=30493200]
+custom_minimum_size = Vector2(360, 190)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -95.0
+offset_right = 180.0
+offset_bottom = 95.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rlxw3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ConfirmPanel" unique_id=1250993125]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="ConfirmLabel" type="Label" parent="ConfirmPanel/VBoxContainer" unique_id=1505106167]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.039215688, 0.019607844, 1)
+theme_override_font_sizes/font_size = 24
+text = "Are you sure?"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="ButtonsRow" type="HBoxContainer" parent="ConfirmPanel/VBoxContainer" unique_id=2010722340]
+layout_mode = 2
+theme_override_constants/separation = 26
+alignment = 1
+
+[node name="YesButton" type="Button" parent="ConfirmPanel/VBoxContainer/ButtonsRow" unique_id=88982214]
+custom_minimum_size = Vector2(110, 42)
+layout_mode = 2
+text = "Yes"
+
+[node name="NoButton" type="Button" parent="ConfirmPanel/VBoxContainer/ButtonsRow" unique_id=373915817]
+custom_minimum_size = Vector2(110, 42)
+layout_mode = 2
+text = "No"
+
+[node name="MuteButton" type="Button" parent="." unique_id=791474461]
+custom_minimum_size = Vector2(130, 40)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -150.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = 60.0
+grow_horizontal = 0
+text = "Sound: ON"

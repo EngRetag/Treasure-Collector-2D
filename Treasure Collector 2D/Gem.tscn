@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b4gwgahqv2fl1"]
+
+[ext_resource type="Texture2D" uid="uid://be4n2obntm0yd" path="res://Assets/Items/gem_blue.png" id="1_3niwm"]
+[ext_resource type="Script" uid="uid://ves0yn88esbb" path="res://collectible.gd" id="2_a2jd7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xn14s"]
+radius = 24.020824
+
+[node name="Gem" type="Area2D" unique_id=1212599164]
+script = ExtResource("2_a2jd7")
+points = 25
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=265263230]
+texture = ExtResource("1_3niwm")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1991233136]
+shape = SubResource("CircleShape2D_xn14s")

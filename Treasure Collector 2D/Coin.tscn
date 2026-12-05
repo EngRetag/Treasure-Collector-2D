@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cx8to0k7esqvy"]
+
+[ext_resource type="Script" uid="uid://ves0yn88esbb" path="res://collectible.gd" id="1_ufda5"]
+[ext_resource type="Texture2D" uid="uid://7dhsa5er8cmt" path="res://Assets/Items/coin_gold.png" id="2_fj540"]
+[ext_resource type="Texture2D" uid="uid://b4jp4cdxiic8f" path="res://Assets/Items/coin_gold_side.png" id="3_kjs0g"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ilabv"]
+radius = 21.377558
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2bqf1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_fj540")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_kjs0g")
+}],
+"loop": 1,
+"name": &"spin",
+"speed": 5.0
+}]
+
+[node name="Coin" type="Area2D" unique_id=1155367598]
+script = ExtResource("1_ufda5")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1803149671]
+shape = SubResource("CircleShape2D_ilabv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=477631585]
+sprite_frames = SubResource("SpriteFrames_2bqf1")
+animation = &"spin"
+autoplay = "spin"
