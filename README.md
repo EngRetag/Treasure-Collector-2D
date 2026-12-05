@@ -13,7 +13,7 @@ Players navigate across **3 progressively challenging levels** (`1152×648` reso
 ## UI/UX Design & Interactive Prototype (Figma)
 The interface was designed around core **Human-Computer Interaction (HCI)** principles—including *Visibility of System Status*, *Error Prevention* (confirmation dialogs), *User Control and Freedom*, and *Affordance* (active vs. disabled revive button states).
 
-- **Interactive Figma Prototype:** [Launch Live Prototype](https://www.figma.com/proto/NUCo5yEtKpjhNDrKaqVjC6/Treasure-Collector-2D?node-id=3-2&starting-point-node-id=3%3A2&t=YRhnbdViJ5Us9qxE-1)
+- **Interactive Figma Prototype:** [Launch Live Prototype](https://www.figma.com/proto/NUCo5yEtKpjhNDrKaqVjC6/Treasure-Collector-2D?node-id=12-303&starting-point-node-id=3%3A2&t=WXEamvl163oVibpV-1&scaling=contain&content-scaling=fixed)
 - **Figma Source File:** Included in [`design/Treasure-Collector-2D.fig`](design/Treasure-Collector-2D.fig)
 
 ### Complete UI/UX Screen Showcase (12 Screens)
